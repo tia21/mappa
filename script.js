@@ -1,6 +1,6 @@
 // Funzione invocata al cambio del menu a tendina
 function evidenziaEdificioDaMenu() {
-    rimuoviSelezione.Precedente();
+    rimuoviSelezionePrecedente();
     const selectMenu = document.getElementById("select-edificio");
     const idSelezionato = selectMenu.value;
     if (idSelezionato) {
