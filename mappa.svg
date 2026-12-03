@@ -47,12 +47,12 @@
       <circle id="snodo-uffici" cx="205" cy="150" r="4" fill="#dc2626" />
       <circle id="snodo-aule" cx="205" cy="430" r="4" fill="#dc2626" />
       <circle id="snodo-mensa" cx="310" cy="300" r="4" fill="#dc2626" />
-
+      <circle id="snodo-laboratori" cx="595" cy="150" r="4" fill="#dc2626" />
+      <circle id="snodo-palestra" cx="595" cy="430" r="4" fill="#dc2626" />
       <!-- Snodi situati agli incroci stradali principali -->
       <circle id="snodo-incrocio-ovest" cx="205" cy="300" r="4" fill="#0284c7" />
       <circle id="snodo-incrocio-est" cx="595" cy="300" r="4" fill="#0284c7" />
+      
  </g>
 
 </svg>
-
-  </svg>
