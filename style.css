@@ -1,6 +1,3 @@
-/* cancella tutto il codice css precedente */
-/* --- codice css precedente ...  */
-/* sostituisci con il nuovo css qui sotto in verde */
 body {
   font-family: Verdana, sans-serif;
   text-align: center;
@@ -38,12 +35,14 @@ select {
   border-radius: 8px;
 }
 
-#layer-edifici g {
+#layer-edifici g,
+#layer-edifici rect {
   cursor: pointer;
-  transition: opacity 0.2s;
+  transition: opacity 0.2s, fill 0.2s;
 }
 
-#layer-edifici g:hover {
+#layer-edifici g:hover,
+#layer-edifici rect:hover {
   opacity: 0.85;
 }
 
@@ -56,22 +55,29 @@ select {
   pointer-events: none;
 }
 
-/* Evidenziazione simmetrica */
-.selezionato-da rect {
+/* Evidenziazione Partenza (funziona sia se l'id è su <g> sia su <rect>, e con entrambi i nomi di classe) */
+.selezionato-da rect,
+rect.selezionato-da,
+.attivo-partenza rect,
+rect.attivo-partenza {
   fill: #16a34a !important; /* Verde per Partenza */
-  stroke: #052e16;
-  stroke-width: 4px;
+  stroke: #052e16 !important;
+  stroke-width: 4px !important;
 }
 
-.selezionato-a rect {
+/* Evidenziazione Destinazione */
+.selezionato-a rect,
+rect.selezionato-a,
+.attivo-destinazione rect,
+rect.attivo-destinazione {
   fill: #dc2626 !important; /* Rosso per Destinazione */
-  stroke: #450a0a;
-  stroke-width: 4px;
+  stroke: #450a0a !important;
+  stroke-width: 4px !important;
 }
 
-/* Regola in style.css: commenta o decommenta display per mostrare/nascondere gli snodi */
+/* Visibilità degli snodi (lascia display: block per vederli, cambia in none per nasconderli) */
 #layer-snodi {
-/* display: none; */
+  display: block;
 }
 
 /* Stile per la linea del percorso dinamico (Serpentina in movimento) */
