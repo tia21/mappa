@@ -15,32 +15,32 @@
     <g id="layer-edifici">
       <g id="edificio-uffici" onclick="selezionaDaMappa('edificio-uffici')">
         <rect x="70" y="80" width="100" height="140" fill="#1e3a8a" rx="6" />
-        <text x="120" y="150" class="label">Uffici</text>
+        <text x="120" y="150" class="label" text-anchor="middle" dominant-baseline="middle">Uffici</text>
       </g>
 
       <g id="edificio-aule" onclick="selezionaDaMappa('edificio-aule')">
         <rect x="70" y="380" width="100" height="140" fill="#2563eb" rx="6" />
-        <text x="120" y="450" class="label">Aule</text>
+        <text x="120" y="450" class="label" text-anchor="middle" dominant-baseline="middle">Aule</text>
       </g>
 
       <g id="edificio-laboratori" onclick="selezionaDaMappa('edificio-laboratori')">
         <rect x="630" y="80" width="100" height="140" fill="#7c3aed" rx="6" />
-        <text x="680" y="150" class="label">Laboratori</text>
+        <text x="680" y="150" class="label" text-anchor="middle" dominant-baseline="middle">Laboratori</text>
       </g>
 
       <g id="edificio-mensa" onclick="selezionaDaMappa('edificio-mensa')">
         <rect x="240" y="180" width="140" height="80" fill="#ea580c" rx="6" />
-        <text x="310" y="220" class="label">Mensa</text>
+        <text x="310" y="220" class="label" text-anchor="middle" dominant-baseline="middle">Mensa</text>
       </g>
 
       <g id="edificio-palestra" onclick="selezionaDaMappa('edificio-palestra')">
         <rect x="630" y="380" width="100" height="140" fill="#dc2626" rx="6" />
-        <text x="680" y="450" class="label">Palestra</text>
+        <text x="680" y="450" class="label" text-anchor="middle" dominant-baseline="middle">Palestra</text>
       </g>
 
-      <g id="edificio-biblioteca" onclick="selezionaDaMappa('edificio-biblioteca')">
-        <rect x="350" y="380" width="140" height="80" rx="6" fill="#0d9488" />
-        <text x="420" y="420" class="label">Biblioteca</text>
+      <g id="edificio-comune" onclick="selezionaDaMappa('edificio-comune')">
+        <rect x="400" y="180" width="140" height="80" rx="6" fill="#0d9488" />
+        <text x="470" y="220" class="label" text-anchor="middle" dominant-baseline="middle">Comune</text>
       </g>
     </g>
 
@@ -54,7 +54,7 @@
       <circle id="snodo-mensa" cx="310" cy="300" r="4" fill="#dc2626" />
       <circle id="snodo-laboratori" cx="595" cy="150" r="4" fill="#dc2626" />
       <circle id="snodo-palestra" cx="595" cy="430" r="4" fill="#dc2626" />
-      <circle id="snodo-biblioteca" cx="420" cy="300" r="4" fill="#dc2626" />
+      <circle id="snodo-comune" cx="470" cy="300" r="4" fill="#dc2626" />
       <!-- Snodi situati agli incroci stradali principali -->
       <circle id="snodo-incrocio-ovest" cx="205" cy="300" r="4" fill="#0284c7" />
       <circle id="snodo-incrocio-est" cx="595" cy="300" r="4" fill="#0284c7" />

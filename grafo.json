@@ -20,22 +20,22 @@
   },
   "snodo-mensa": {
     "snodo-incrocio-ovest": 100,
-    "snodo-biblioteca": 100,
+    "snodo-comune": 100,
     "edificio-mensa": 30
   },
   "edificio-mensa": {
     "snodo-mensa": 30
   },
-  "snodo-biblioteca": {
+  "snodo-comune": {
     "snodo-mensa": 100,
     "snodo-incrocio-est": 100,
-    "edificio-biblioteca": 30
+    "edificio-comune": 30
   },
-  "edificio-biblioteca": {
-    "snodo-biblioteca": 30
+  "edificio-comune": {
+    "snodo-comune": 30
   },
   "snodo-incrocio-est": {
-    "snodo-biblioteca": 100,
+    "snodo-comune": 100,
     "snodo-laboratori": 100,
     "snodo-palestra": 100
   },

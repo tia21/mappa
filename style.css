@@ -46,6 +46,11 @@ select {
   opacity: 0.85;
 }
 
+select {
+  text-align: center;
+  text-align-last: center;
+}
+
 .label {
   fill: white;
   font-size: 16px;
